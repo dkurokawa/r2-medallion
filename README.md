@@ -6,7 +6,7 @@ R2 Data Catalog and R2 SQL** — no external compute, no separate warehouse.
 
 日本語版: [README.ja.md](README.ja.md)
 
-- Scale: 6,878–32,557 bronze objects per day (as of 2026-09); 240 days backfilled.
+- Scale: about 560–33,000 bronze objects per day (2026-01 to 2026-12); 240 days backfilled.
 - Focus: correctness under retries. Each day reconciles its own counts, then re-counts
   what actually landed in the tables.
 
